@@ -1,9 +1,9 @@
 cask "dispatch" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.54.0"
-  sha256 arm:   "8ce84f7dc937851ff560a4c6c34f16c459cca899e713e2694ec879e2465c9b7b",
-         intel: "5a75bbe59a558f1aa9e7ddfda8fbd1096f37426a4d7ee04ab0a2f078fe75117d"
+  version "0.55.0"
+  sha256 arm:   "e4cd95930a35c87918f081f5f5a93eb533a44bb27d642bbaeb854a34e63ff2e6",
+         intel: "3eddddac94db485f2ed2853dc75069fffd4646728290d517f8566be380c9f5c9"
 
   url "https://github.com/wsoule/dispatch/releases/download/v#{version}/Dispatch_#{version}_#{arch}.dmg"
   name "Dispatch"
