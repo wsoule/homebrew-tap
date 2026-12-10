@@ -1,30 +1,30 @@
 cask "dispatch" do
-  arch arm: "aarch64", intel: "x64"
+  version "1.0.6"
+  sha256 "871975eb73f0e94ceaf9aebafa77893645480648d2d8812ee58936adf4cd8182"
 
-  version "0.57.0"
-  sha256 arm:   "82b1055189e47bff584ab8051a6e838939160f74fb673af1d5b4d798fbf29e26",
-         intel: "df2da0ec10a34a54bad80ac7c0b0e40729d4381e5a6e6ad4bda5d56258e6c8cf"
-
-  url "https://github.com/wsoule/dispatch/releases/download/v#{version}/Dispatch_#{version}_#{arch}.dmg"
+  url "https://github.com/wsoule/dispatch/releases/download/app-v#{version}/Dispatch_#{version}_universal.dmg"
   name "Dispatch"
-  desc "Git-native task tracking and AI-agent orchestration desktop app"
-  homepage "https://github.com/wsoule/dispatch"
+  desc "Task queue and tracker for coding agents, with an Overseer you talk to"
+  homepage "https://dispatch.foo/"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://github.com/wsoule/dispatch/releases"
+    regex(/^app-v(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases
   end
 
-  depends_on :macos
+  auto_updates true
+  depends_on macos: :ventura
 
   app "Dispatch.app"
-  binary "#{appdir}/Dispatch.app/Contents/Resources/resources/dispatch-cli", target: "dispatch"
+  binary "#{appdir}/Dispatch.app/Contents/MacOS/dispatch-core"
 
   zap trash: [
-    "~/Library/Application Support/dev.dispatch.app",
-    "~/Library/Caches/dev.dispatch.app",
-    "~/Library/Preferences/dev.dispatch.app.plist",
-    "~/Library/Saved Application State/dev.dispatch.app.savedState",
-    "~/Library/WebKit/dev.dispatch.app",
+    "~/Library/Application Support/foo.dispatch.Dispatch",
+    "~/Library/Caches/foo.dispatch.Dispatch",
+    "~/Library/HTTPStorages/foo.dispatch.Dispatch",
+    "~/Library/Preferences/foo.dispatch.Dispatch.plist",
+    "~/Library/Saved Application State/foo.dispatch.Dispatch.savedState",
+    "~/Library/WebKit/foo.dispatch.Dispatch",
   ]
 end
