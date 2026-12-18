@@ -1,6 +1,6 @@
 cask "dispatch" do
-  version "1.0.21"
-  sha256 "3563d59210305bb885b8d070fb8525ad2aef763f1fc9d8a25723a9ee3060d6e9"
+  version "1.0.22"
+  sha256 "ab5a94010f833aa208895b5c8435be1b79a3aa9e29c72c385e2c8d296026afeb"
 
   url "https://github.com/wsoule/dispatch/releases/download/app-v#{version}/Dispatch_#{version}_universal.dmg"
   name "Dispatch"
