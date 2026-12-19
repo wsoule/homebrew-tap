@@ -1,6 +1,6 @@
 cask "write-md" do
-  version "1.2.1"
-  sha256 "5c4ad055eba2b75bdba2f5cac42f82fce8634916637f2ec0908c3cf33d89bf00"
+  version "1.3.0"
+  sha256 "13ebd01ba55eff2af0496bcfa7002d25088bd91e90c14958f98e9d88e1ab55d9"
 
   url "https://github.com/wsoule/Write/releases/download/v#{version}/Write-#{version}.zip"
   name "Write"
