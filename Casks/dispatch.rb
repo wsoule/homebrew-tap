@@ -1,6 +1,6 @@
 cask "dispatch" do
-  version "1.0.38"
-  sha256 "e1af7980d2a79304eebd61f0a44edfa486e1c76cc3d6c263c16605d0763b4ec6"
+  version "1.0.39"
+  sha256 "2cf2b9a6958773d4dba795692f01c6cd2f51ea64e569511ad4fbfac671bd5981"
 
   url "https://github.com/Riffle-Works/dispatch-app/releases/download/app-v#{version}/Dispatch_#{version}_universal.dmg"
   name "Dispatch"
